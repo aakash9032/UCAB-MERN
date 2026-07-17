@@ -92,7 +92,7 @@ UCAB-MERN/
 
 ### Landing Page
 
-_Add your screenshot here_
+![Landing Page](screenshots/landing-page.png)
 
 ### User Login
 
@@ -133,7 +133,7 @@ _Add your screenshot here_
 ### Clone Repository
 
 ```bash
-git clone https://github.com/YOUR_USERNAME/UCAB-MERN.git
+git clone https://github.com/aakash9032/UCAB-MERN.git
 ```
 
 ### Install Client
