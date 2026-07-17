@@ -155,7 +155,7 @@ UCAB-MERN/
 
 ## Landing Page
 
-![Landing Page](Screenshoots/Landing.png)
+![Landing Page](screenshots/Landing.png)
 
 ## User Login
 
