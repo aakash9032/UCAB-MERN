@@ -4,7 +4,7 @@ A full-stack Cab Booking Web Application developed using the MERN Stack (MongoDB
 
 ---
 
-viedo demo
+🎥 Demo Video
 https://drive.google.com/file/d/1rF2GcsJU5PAFi9-Vz8lJIi7RqqhtW83_/
 
 Project templates
