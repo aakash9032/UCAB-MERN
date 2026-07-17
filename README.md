@@ -153,17 +153,45 @@ UCAB-MERN/
 
 # 📸 Screenshots
 
-- Landing Page
-- ![Landing](screenshots/landing.png)
-- User Login
-- User Dashboard
-- Available Cars
-- Book Ride
-- My Bookings
-- Admin Dashboard
-- Manage Cars
-- Users
-- Bookings
+## Landing Page
+
+![Landing Page](screenshots/Landing.png)
+
+## User Login
+
+![User Login](screenshots/User_Login.png)
+
+## User Dashboard
+
+![User Dashboard](screenshots/User_Home.png)
+
+## Available Cars
+
+![Available Cars](screenshots/User_Cabs.png)
+
+## Book Ride
+
+![Book Ride](screenshots/User_BookRide.png)
+
+## My Bookings
+
+![My Bookings](screenshots/User_MyBookings.png)
+
+## Admin Dashboard
+
+![Admin Dashboard](screenshots/Admin_Dashboard.png)
+
+## Manage Cars
+
+![Manage Cars](screenshots/Admin_ManageCars.png)
+
+## Users
+
+![Users](screenshots/Users.png)
+
+## Bookings
+
+![Bookings](screenshots/Admin_Bookings.png)
 
 ---
 
