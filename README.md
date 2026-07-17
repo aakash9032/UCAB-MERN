@@ -153,8 +153,6 @@ UCAB-MERN/
 
 # 📸 Screenshots
 
-> Screenshots of the application are available in the **screenshots/** folder.
-
 - Landing Page
 - User Login
 - User Dashboard
