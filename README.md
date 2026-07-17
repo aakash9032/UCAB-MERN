@@ -154,6 +154,7 @@ UCAB-MERN/
 # 📸 Screenshots
 
 - Landing Page
+- ![Landing Page](screenshots/landing.png)
 - User Login
 - User Dashboard
 - Available Cars
