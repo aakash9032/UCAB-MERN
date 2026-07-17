@@ -1,51 +1,66 @@
 # 🚖 UCAB - MERN Stack Cab Booking System
 
-A full-stack Cab Booking Web Application developed using the MERN Stack (MongoDB, Express.js, React.js, Node.js). The application allows users to register, log in, browse available cars, book rides, and manage bookings, while administrators can manage users, cars, and bookings through a dedicated dashboard.
+UCAB is a full-stack Cab Booking Web Application developed using the **MERN Stack (MongoDB, Express.js, React.js, and Node.js)**. The application provides a secure and user-friendly platform where users can register, log in, browse available cars, and book rides, while administrators can efficiently manage users, cars, and bookings through a dedicated dashboard.
 
 ---
 
-🎥 Demo Video
+# 🎯 Project Objective
+
+The objective of UCAB is to digitize the traditional cab booking process by providing a secure, responsive, and easy-to-use web application. The system improves booking efficiency for users while offering administrators complete control over vehicle management, user management, and ride bookings.
+
+---
+
+# 🎥 Demo Video
+
 https://drive.google.com/file/d/1rF2GcsJU5PAFi9-Vz8lJIi7RqqhtW83_/
 
-Project templates
+---
+
+# 📄 Project Documentation (Phase Wise Templates)
+
 https://drive.google.com/drive/folders/1kqChWvT-y5iZ3QBPj5Hq8407ekGWgjpe
 
+---
 
-## 🚀 Features
+# 🚀 Features
 
-### 👤 User Module
+## 👤 User Module
 
-- User Registration & Login
+- User Registration
+- User Login
 - Secure JWT Authentication
 - View Available Cars
 - Book a Cab
-- View My Bookings
-- Responsive User Dashboard
+- View Booking History
+- Responsive User Interface
 
-### 👨‍💼 Admin Module
+## 👨‍💼 Admin Module
 
-- Admin Registration & Login
+- Admin Registration
+- Admin Login
 - Dashboard with Statistics
 - Dashboard Charts
 - Add New Cars
 - Edit Car Details
 - Delete Cars
+- Upload Car Images
 - View Registered Users
 - View All Bookings
-- Upload Car Images
 
 ---
 
-## 🛠 Tech Stack
+# 🛠 Technology Stack
 
-### Frontend
+## Frontend
+
 - React.js
 - React Router DOM
 - Bootstrap
 - Axios
 - Recharts
 
-### Backend
+## Backend
+
 - Node.js
 - Express.js
 - MongoDB
@@ -54,12 +69,59 @@ https://drive.google.com/drive/folders/1kqChWvT-y5iZ3QBPj5Hq8407ekGWgjpe
 - Bcrypt
 - Multer
 
-### Database
+## Database
+
 - MongoDB Atlas
 
 ---
 
-## 📂 Project Structure
+# 🏗 System Architecture
+
+```
+React.js Frontend
+        │
+        ▼
+ REST API (Axios)
+        │
+        ▼
+Express.js + Node.js
+        │
+        ▼
+MongoDB Atlas
+```
+
+---
+
+# 🔒 Security Features
+
+- JWT Authentication
+- Password Encryption using Bcrypt
+- Protected API Routes
+- Role-Based Access Control
+
+---
+
+# 📋 CRUD Operations
+
+### User
+
+- Create Account
+- Login
+- View Cars
+- Book Ride
+- View Booking History
+
+### Admin
+
+- Add Cars
+- Update Car Details
+- Delete Cars
+- Manage Users
+- View All Bookings
+
+---
+
+# 📂 Project Structure
 
 ```
 UCAB-MERN/
@@ -83,60 +145,38 @@ UCAB-MERN/
 │
 ├── screenshots/
 ├── video-demo/
+├── Phase Wise Templates/
 └── README.md
 ```
 
 ---
 
-## 📸 Screenshots
+# 📸 Screenshots
 
-### Landing Page
+> Screenshots of the application are available in the **screenshots/** folder.
 
-![Landing Page](screenshots/landing-page.png)
-
-### User Login
-
-_Add your screenshot here_
-
-### User Dashboard
-
-_Add your screenshot here_
-
-### Available Cars
-
-_Add your screenshot here_
-
-### My Bookings
-
-_Add your screenshot here_
-
-### Admin Dashboard
-
-_Add your screenshot here_
-
-### Manage Cars
-
-_Add your screenshot here_
-
-### Users
-
-_Add your screenshot here_
-
-### Bookings
-
-_Add your screenshot here_
+- Landing Page
+- User Login
+- User Dashboard
+- Available Cars
+- Book Ride
+- My Bookings
+- Admin Dashboard
+- Manage Cars
+- Users
+- Bookings
 
 ---
 
-## ⚙ Installation
+# ⚙ Installation Guide
 
-### Clone Repository
+## Clone Repository
 
 ```bash
 git clone https://github.com/aakash9032/UCAB-MERN.git
 ```
 
-### Install Client
+## Install Client
 
 ```bash
 cd client
@@ -144,7 +184,7 @@ npm install
 npm run dev
 ```
 
-### Install Server
+## Install Server
 
 ```bash
 cd server
@@ -154,30 +194,54 @@ node src/server.js
 
 ---
 
-## 🔐 Environment Variables
+# 🔐 Environment Variables
 
-Create a `.env` file inside the `server` folder.
+Create a `.env` file inside the **server** folder.
 
 ```env
-MONGO_URI=Your_MongoDB_Connection_String
-JWT_SECRET=Your_JWT_Secret
+PORT=5000
+MONGO_URI=YOUR_MONGODB_CONNECTION_STRING
+JWT_SECRET=YOUR_SECRET_KEY
 ```
 
 ---
 
-## 🌟 Future Enhancements
+# 📦 API Modules
 
-- Online Payments
-- Live Driver Tracking
-- Google Maps Integration
-- Ride History Analytics
-- Driver Ratings & Reviews
-- Email Notifications
-- Mobile App
+- Authentication APIs
+- User APIs
+- Admin APIs
+- Car Management APIs
+- Booking APIs
+- Image Upload APIs
 
 ---
 
-## 👨‍💻 Author
+# 🌟 Future Enhancements
+
+- Online Payment Gateway
+- Live Driver Tracking
+- Google Maps Integration
+- Driver Ratings & Reviews
+- Email Notifications
+- Ride Fare Estimation
+- Mobile Application
+
+---
+
+# 📄 Documentation Included
+
+This repository contains:
+
+- Source Code
+- Project Screenshots
+- Demo Video
+- Phase Wise Templates
+- README Documentation
+
+---
+
+# 👨‍💻 Author
 
 **Aakash**
 
@@ -185,6 +249,6 @@ B.Tech – Computer Science Engineering
 
 ---
 
-## ⭐ If you like this project
+# ⭐ Support
 
-Give this repository a ⭐ on GitHub.
+If you found this project helpful, please consider giving this repository a ⭐ on GitHub.
